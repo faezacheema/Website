@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact & Appointments — Cheema & Co.</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand small">Cheema & Co. Advocates</div>
+      <nav class="nav"><ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cases.html">Cases</a></li>
+        <li><a href="domains.html">Practice Areas</a></li>
+        <li><a href="firm.html">Firm</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container contact-hero">
+      <h2>Book an Appointment</h2>
+      <p>Please complete the form below. We will respond within 48 hours for scheduling.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm" action="mailto:info@cheema-law.com" method="post" enctype="text/plain">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" required>
+
+          <label for="caseType">Case Type</label>
+          <select id="caseType" name="caseType" required>
+            <option value="">Select case type</option>
+            <option>Criminal Defence</option>
+            <option>Corporate / Commercial</option>
+            <option>Family Law</option>
+            <option>Pro Bono / Human Rights</option>
+            <option>Other</option>
+          </select>
+
+          <label for="apptDate">Preferred appointment date</label>
+          <input id="apptDate" name="apptDate" type="date">
+
+          <label for="apptTime">Preferred time</label>
+          <input id="apptTime" name="apptTime" type="time">
+
+          <label for="message">Brief description of your matter</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <label class="checkbox">
+            <input type="checkbox" name="consent" required>
+            I authorize Cheema & Co. to contact me regarding this enquiry and agree to the privacy policy.
+          </label>
+
+          <button type="submit" class="btn">Request Appointment</button>
+        </form>
+
+        <aside class="contact-info">
+          <h3>Office — Cheema & Co. Advocates</h3>
+          <p><strong>Address:</strong> Model Town, Lahore, Pakistan</p>
+          <p><strong>Email:</strong> info@cheema-law.com</p>
+          <p><strong>Phone:</strong> +92 300 1234567</p>
+
+          <h4>Google Maps</h4>
+          <div class="map-wrapper">
+            <iframe src="https://maps.google.com/maps?q=Model%20Town%20Lahore&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© Cheema & Co. Advocates — Contact</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

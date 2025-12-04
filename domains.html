@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Practice Areas — Faeza A. Cheema</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand small">Faeza A. Cheema</div>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cases.html">Cases</a></li>
+          <li><a class="active" href="domains.html">Practice Areas</a></li>
+          <li><a href="firm.html">Firm</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container domains-hero">
+      <h2>Practice Domains</h2>
+      <p class="muted">Click any domain to read a short summary of expertise and representative services.</p>
+
+      <div class="domains-grid">
+        <div class="domain-card clickable interactive" data-modal="modal-criminal">
+          <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?q=80&w=900&auto=format&fit=crop&s=placeholder" alt="Criminal law">
+          <h4>Criminal Defence</h4>
+        </div>
+
+        <div class="domain-card clickable interactive" data-modal="modal-corporate">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=900&auto=format&fit=crop&s=placeholder" alt="Corporate law">
+          <h4>Corporate & Commercial</h4>
+        </div>
+
+        <div class="domain-card clickable interactive" data-modal="modal-probono">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=900&auto=format&fit=crop&s=placeholder" alt="Pro bono">
+          <h4>Pro Bono & Human Rights</h4>
+        </div>
+
+        <div class="domain-card clickable interactive" data-modal="modal-family">
+          
+          <img src="images.jpg">
+           <h4>Family & Civil Disputes</h4>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <div class="modal" id="modal-criminal" aria-hidden="true">
+    <div class="modal-panel"><button class="modal-close" data-close>&times;</button>
+      <h3>Criminal Defence</h3>
+      <p>Strategic defence in trial and appellate courts. Bail applications, evidence strategy, plea negotiations and high-profile criminal litigation.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-corporate" aria-hidden="true">
+    <div class="modal-panel"><button class="modal-close" data-close>&times;</button>
+      <h3>Corporate & Commercial</h3>
+      <p>Contract drafting & disputes, shareholder litigation, compliance, M&A advisory and dispute resolution.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-probono" aria-hidden="true">
+    <div class="modal-panel"><button class="modal-close" data-close>&times;</button>
+      <h3>Pro Bono & Human Rights</h3>
+      <p>Representation of vulnerable clients and public-interest litigation with a focus on constitutional protections.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-family" aria-hidden="true">
+    <div class="modal-panel"><button class="modal-close" data-close>&times;</button>
+      <h3>Family & Civil Disputes</h3>
+      <p>Custody, maintenance, property & civil remedies; negotiation and litigation focused on practical outcomes.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">© Faeza A. Cheema — Practice Areas</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

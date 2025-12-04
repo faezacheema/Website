@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Faeza Aamir Cheema — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-title">Faeza Aamir Cheema</div>
+        <div class="brand-sub">Senior Advocate — Cheema &amp; Co.</div>
+      </div>
+
+      <nav class="nav" aria-label="Main Navigation">
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="cases.html">Cases</a></li>
+          <li><a href="domains.html">Practice Areas</a></li>
+          <li><a href="firm.html">Firm</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero hero-law">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Faeza Aamir Cheema</h1>
+          <h2>Advocacy • Litigation • Justice</h2>
+          <p class="lead">Seasoned advocate specializing in criminal defence, corporate litigation and pro bono human-rights representation.</p>
+          <a class="btn" href="contact.html">Request Consultation</a>
+        </div>
+
+        <div class="hero-image">
+
+          <img src="law-school-time.jpg"
+               alt="Lawyer portrait" id="heroPortrait">
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="container three-section interactive-grid">
+      
+      <article class="card interactive">
+        <h3>Current Role</h3>
+        <p><strong>Senior Partner — Cheema &amp; Co. Advocates</strong><br>
+        Leading litigation teams in High Court and Supreme Court matters. Counsel to corporate & individual clients. Courtroom strategy, appellate work and negotiation.</p>
+      </article>
+
+      
+      <article class="card interactive clickable" data-modal="modal-education" aria-haspopup="dialog" role="button" tabindex="0">
+        <h3>Education</h3>
+        <p>LL.B. — University of the Punjab; Bar Vocational Course — Pakistan Bar Council; Continuous legal education.</p>
+        <small class="muted">Click to view details</small>
+      </article>
+
+      
+      <article class="card interactive clickable" data-modal="modal-bar" aria-haspopup="dialog" role="button" tabindex="0">
+        <h3>Bar Certification</h3>
+        <p>Enrolled as Advocate of the Lahore High Court — Bar Roll No: <strong>2015–FAC–102</strong></p>
+        <small class="muted">Click for certification details</small>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <strong>Faeza Aamir Cheema</strong> — Advocate. Cheema &amp; Co. Advocates.</p>
+    </div>
+  </footer>
+
+  
+  <div class="modal" id="modal-education" aria-hidden="true" role="dialog" aria-labelledby="eduTitle">
+    <div class="modal-panel">
+      <button class="modal-close" data-close>&times;</button>
+      <h3 id="eduTitle">Education & Certifications</h3>
+      <ul class="list">
+        <li><strong>LL.B.</strong> — University of the Punjab, 2014</li>
+        <li><strong>Bar Vocational Course</strong> — Pakistan Bar Council, 2015</li>
+        <li>Advanced seminars: Evidence Law, Corporate Compliance, Human Rights Litigation</li>
+      </ul>
+      <p class="muted">Click outside or the × button to close.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-bar" aria-hidden="true" role="dialog" aria-labelledby="barTitle">
+    <div class="modal-panel">
+      <button class="modal-close" data-close>&times;</button>
+      <h3 id="barTitle">Bar Details</h3>
+      <p>Advocate enrolled with Punjab Bar Council. <br><strong>Roll No:</strong> 2015–FAC–102</p>
+      <p>Member, Human Rights Committee. Admitted to practice before High Courts and Supreme Court (on application).</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
